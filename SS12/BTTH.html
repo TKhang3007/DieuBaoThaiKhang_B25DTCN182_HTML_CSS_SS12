@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-learning Mini Dashboard</title>
+    <link rel="stylesheet" href="./BTTH.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="header-container">
+            <div class="logo">Elearning</div>
+            
+            <div class="search-bar">
+                <input type="text" placeholder="Tìm khóa học...">
+            </div>
+
+            <nav class="nav-links">
+                <a href="#">Khóa học</a>
+                <a href="#">Tiến độ</a>
+                <a href="#">Hồ sơ</a>
+            </nav>
+
+            <div class="hamburger">☰</div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            
+            <section class="welcome-card">
+                <div class="welcome-text">
+                    <h2>Xin chào, Bạn tôi!</h2>
+                    <p>Chúc bạn học tập hiệu quả hôm nay</p>
+                </div>
+                <div class="welcome-progress">
+                    <div class="progress-info">Tiến độ tổng: 68%</div>
+                    <div class="progress-bar-wrap">
+                        <div class="progress-fill" style="width: 68%;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="course-section">
+                <h3 class="section-title">Khóa học đang học</h3>
+                <div class="course-grid">
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('https://picsum.photos/400/200?random=1');"></div>
+                        <div class="card-body">
+                            <h4>CSS Flexbox & Grid</h4>
+                            <p>Hoàn thành: 85%</p>
+                            <button class="btn-primary">Tiếp tục học</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('https://picsum.photos/400/200?random=2');"></div>
+                        <div class="card-body">
+                            <h4>JavaScript Cơ bản</h4>
+                            <p>Hoàn thành: 42%</p>
+                            <button class="btn-primary">Tiếp tục học</button>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('https://picsum.photos/400/200?random=3');"></div>
+                        <div class="card-body">
+                            <h4>Responsive Web Design</h4>
+                            <p>Hoàn thành: 95%</p>
+                            <button class="btn-primary">Tiếp tục học</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="course-section">
+                <h3 class="section-title">Khóa học gợi ý</h3>
+                <div class="recommend-grid">
+                    <div class="card recommend-card">
+                        <div class="card-img small" style="background-image: url('https://picsum.photos/400/200?random=4');"></div>
+                        <div class="card-body">
+                            <h4>React cho người mới</h4>
+                            <p>Bắt đầu ngay hôm nay</p>
+                        </div>
+                    </div>
+                    <div class="card recommend-card">
+                        <div class="card-img small" style="background-image: url('https://picsum.photos/400/200?random=5');"></div>
+                        <div class="card-body">
+                            <h4>Python Cơ bản</h4>
+                            <p>Phù hợp beginner</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+</body>
+</html>
